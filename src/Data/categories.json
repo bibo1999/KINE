@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cat-001",
+    "name": "Dinnerware",
+    "slug": "dinnerware",
+    "description": "Thoughtfully made stoneware, designed for lasting rituals.",
+    "hero_image_url": "/images/cat-001-hero.webp"
+  },
+  {
+    "id": "cat-002",
+    "name": "Glassware",
+    "slug": "glassware",
+    "description": "Sculptural forms for everyday moments.",
+    "hero_image_url": "/images/cat-002-hero.webp"
+  }
+]

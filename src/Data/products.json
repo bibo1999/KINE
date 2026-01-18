@@ -1,0 +1,35 @@
+
+[
+  {
+    "id": "prod-001",
+    "name": "The Minimalist Dinner Set",
+    "category_id": "cat-001",
+    "price": 129.99,
+    "description": "A complete set of hand-finished stoneware, designed for quiet, modern living. Includes 4 dinner plates, 4 salad plates, and 4 bowls.",
+    "variants": [
+      {"color": "Cloud White", "hex": "#F5F5F5", "sku": "MW-CW-001"},
+      {"color": "Midnight Blue", "hex": "#191970", "sku": "MW-MB-001"},
+      {"color": "Desert Taupe", "hex": "#C2B280", "sku": "MW-DT-001"}
+    ],
+    "image_urls": [
+      "/Images/DinnerSet1.jpg",
+      "/Images/DinnerSet2.jpg",
+      "/Images/DinnerSet3.jpg"
+    ]
+  },
+  {
+    "id": "prod-002",
+    "name": "Sculptural Glassware Set",
+    "category_id": "cat-002",
+    "price": 49.50,
+    "description": "Hand-blown, lead-free crystal glasses with a unique, subtle ripple effect. Perfect for water, wine, or cocktails.",
+    "variants": [
+      {"color": "Clear", "hex": "#FFFFFF", "sku": "SG-CL-002"},
+      {"color": "Smoked Grey", "hex": "#696969", "sku": "SG-SG-002"}
+    ],
+    "image_urls": [
+      "/images/prod-002-main.webp",
+      "/images/prod-002-detail-1.webp"
+    ]
+  }
+]

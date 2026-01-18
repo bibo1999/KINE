@@ -1,0 +1,40 @@
+@theme {
+  --color-fable-primary: #1A1A1A;
+  --color-fable-secondary: #F5F5F5;
+  --color-fable-accent: #C2B280;
+
+  --font-sans: "Neue Haas Grotesk Display", ui-sans-serif, system-ui;
+  --font-serif: "Tiempos Headline", ui-serif, Georgia;
+
+  --ease-fable: cubic-bezier(0.25, 1, 0.5, 1);
+
+  --duration-fable-slow: 700ms;
+}
+
+@utility text-h1 {
+  @apply text-5xl md:text-7xl font-serif leading-tight;
+}
+
+@utility text-h2 {
+  @apply text-3xl md:text-5xl font-serif leading-snug;
+}
+
+@utility text-body {
+  @apply text-base md:text-lg font-sans;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-fable-secondary);
+  color: var(--color-fable-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
